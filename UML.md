@@ -1,0 +1,7 @@
+## Use case diagrams
+* **_Extend_** is a relationship used when a use case _conditionally_ adds steps to another.
+* **_Include_** is a relationship used for use case fragments that are repeated in multiple use cases. These fragments cannot stand alone and the original use case is incomplete without them.
+
+![Use case example](http://agilemodeling.com/images/models/useCaseReuse.gif)
+
+[What's is the difference between include and extend in use case diagram?](http://stackoverflow.com/questions/1696927/whats-is-the-difference-between-include-and-extend-in-use-case-diagram)
