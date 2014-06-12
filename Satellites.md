@@ -25,4 +25,9 @@ Effective for broadcast distribution and continuous planetary communications.
 ![](http://www.ssec.wisc.edu/sose/pirs/images/polar_orbit.jpg)
 
 * Human space flight
+
+**References**
+* [What is geostationary orbit, and why is it so important?](http://www.geek.com/science/geek-answers-what-is-geostationary-orbit-and-why-is-it-so-important-1579225/)
+* [Satellite Technology and Orbits](http://cimss.ssec.wisc.edu/sage/remote_sensing/lesson1/concepts.html)
+* [VSAT Caribbean](http://vsatcaribbean.com/vsat-satellite-basics-guide.html)
  
