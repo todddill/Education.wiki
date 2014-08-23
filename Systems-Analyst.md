@@ -8,7 +8,10 @@
 * Self-disciplined
 * Self-motivated
 
+A "Systems Analyst" must be able to perform various roles which will require effective communication such as negotiator, teacher, mentor, collaborator, and manager.
+
 > Being a problem solver is really what the job is about.  The business will be looking to a "Systems Analyst" to help them solve business problems.  Being self-disciplined and self-motivated is important because much of the time technology and requirements are loosely defined, but the timelines are set.  So it becomes important for the "Systems Analyst" to make decisions on technology and firm up requirements so that the timelines can either be met or adjusted early in the process.  And that is where being a good communicator will be important.  You will need to be able to interact effectively with peers, management, end users, customers and clients, and being a good communicator is going to enable that.  The "Systems Analyst" will need to explain technical concepts to non-technical people; convert business requirements into technical instructions for other analysts.
+
 
 ## Technical Knowledge
 * Computer hardware
@@ -42,6 +45,8 @@
 * Organizational structure
 * Organization management techniques
 * Functional work processes 
+
+> Understanding these will help the "Systems Analyst" better understand the requirements and timelines, and will also help the analyst offer alternatives and flexible solutions.  The business will have processes they perform in a certain way because there is a degree of comfort in doing it that way.  That's how they've always done it.  But armed with business analysis skills, the analyst can identify improvements and increase efficiency with these processes.  Some "Systems Analysts" may elect to study business in both undergraduate and post-graduate work.
 
 
 
