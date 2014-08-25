@@ -78,6 +78,11 @@ Some specific jobs that fulfill the role of a "Systems Analyst":
 * Analyst – Business systems, Systems support
 * Developer – Web, systems
 * Architect – Web, System, Software
+* Project Manager
+* Database administrator
+* Network administrator
+
+> ...and there are many, many more.  The point is that pretty much any job in IT can serve the role of a "Systems Analyst".
 
 
 
