@@ -18,30 +18,26 @@ Rather than estimate time - estimate complexity.  One technique for doing this i
 * 8 is something where I have questions and will need to a significant amount of research. Really don't know how much work is needed at this point.
 * 13 and higher are things where very little is known about the requirement and complexity seems significant.  These stories will likely be broken into smaller stories as more is learned.
 
-Another technique that can be used at a high level (epic or feature) is T-Shirt sizing.  This is where you'll size backlog items as small, medium, large, extra large, etc. relative to one another.  If one task seems small, than another that feels bigger may be sized at medium.  This is useful to give management when they are trying gauge projects for the coming quarter perhaps.  They don't want to take on too many extra larges or too few smalls.
+Another technique that can be used at a high level (epic or feature) is T-Shirt sizing.  This is where you'll size backlog items as **small**, **medium**, **large**, **extra large**, etc. relative to one another.  If one task seems **small**, than another that feels bigger may be sized at **medium**.  This is useful to give management when they are trying gauge projects for the coming quarter perhaps.  They don't want to take on too many **extra larges** or too few **smalls**.
 
 As you learn more, gain more experience in the project space, many of the more complex, higher level epics, features and stories will be broken down into more specific, lower complexity tasks.  The team will establish a velocity for how many task points can be completed in a sprint.  Initially, the velocity will be low and will involve fewer, more complicated tasks.  But as time goes on - usually after 3 sprints - the team will get better at estimating, they'll learn more about each other and the project domain.  This will result in a higher, more stable velocity, with the team taking on more points.  Task sizes will stabilize also with few high complexity tasks.
 
-Some estimation techniques involve identifying countable components of the systems, then applying some time or complexity based metric to these in order to provide an educated estimate with increased accuracy.  Some examples of countable components are things like:
+The estimation techniques discussed so far are based on consensus from the team that whatever is being estimated feels like it is one thing or another based on some knowledge of the task.  Other estimation techniques are a little less relative in nature.  Some may involve identifying countable components of the systems, then applying some time or complexity based metric to these in order to provide an educated estimate with increased accuracy.  Some examples of countable components are things like:
 
-    Input data flows
-    Output data flows
-    Business events
-    Human systems / manual processes
-    Automated systems / processes
-    Stakeholders
-    Uncertain connections
+* Input data flows
+* Output data flows
+* Business events
+* Human systems / manual processes
+* Automated systems / processes
+* Stakeholders
+* Uncertain connections
 	
-There are likely many others depending on the project and the estimation technique.  Counting components and applying a metric can produce a rough, high level estimate with more accuracy that T-Shirt sizing
+There are likely many others depending on the project and the estimation technique.  Counting components and applying a metric can produce an estimate with more accuracy that something like T-Shirt sizing.
 
-Understand that estimations are not set in stone.  They are estimates.  Change is inevitable and the longer the team is engaged with the project, the more they will learn, and re-estimation will be necessary in order to improve the accuracy of a projected target release date.  Some initial estimates will go up as complexities are realized, some will go down as the team learns things are not as difficult as they originally projected.
-
-If re-estimation cause the targeted release date to extend, the business has the option to:
-	add time - change the release date
-	add resources - add more people to the project
-		this is a sliding scale, not a direct 1 to 1 correlation between velocity and resources.  Twice as many resources will not necessarily double the velocity.  Must consider onboarding and management of new resources, as well as division of tasks so that additional resources will compliment rather than impede one another.
-	reduce scope
-		a reduction in scope should not equate to a reduction in quality.  Do not eliminate or reduce testing for example.  Consider moving optional features to a future release.
+Whatever the technique, estimations are not set in stone.  They are estimates.  Change is inevitable and the longer the team is engaged with the project, the more they will learn, and re-estimation will be necessary in order to verify the accuracy of a projected target release date.  Some initial estimates will go up as complexities are realized, some will go down as the team learns many tasks are not as difficult as they originally projected.  If re-estimation causes the targeted release date to extend, the business has the option to:
+* add time - change the release date
+* add resources - add more people to the project.  This is a sliding scale, not a direct 1 to 1 correlation between velocity and resources.  Twice as many resources will not necessarily double the velocity.  Must consider on-boarding and management of new resources, as well as division of tasks so that additional resources will compliment rather than impede one another.
+* reduce scope - a reduction in scope should not equate to a reduction in quality.  Do not eliminate or reduce testing for example.  Consider moving optional features to a future release.
 
 Prioritization
 Scrum Ceremony - Backlog Grooming
