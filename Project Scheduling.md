@@ -11,12 +11,12 @@ These epics, features and stories will be what the team estimates so that the pr
 In the Scrum methodology, we have a regular meeting - usually weekly - where we go over the project backlog, which are all the epics, features and stories that make up the project.  You wont get through the whole backlog, so you want to focus on work that will be done in the upcoming implementation cycle, called a _sprint_.  Focus here first, then move on to other work if time permits.  This meeting is typically right around an hour and it is important to not get into detailed design in this meeting or you'll never get through the backlog.  
 
 Rather than estimate time - estimate complexity.  One technique for doing this is [planning poker](http://en.wikipedia.org/wiki/Planning_poker).  The team should set a relative scale for this.  For me, it typically goes something like this:
-1. One is something where I know exactly what I need to do and where I need to do it.  No questions and a minimal amount of work.  The smallest amount of complexity.
-2. Two is something where I know exactly what I need to do and where I need to do it.  No questions and a larger amount of work compared to a one.  A small amount of complexity.
-3. Three is something where I know pretty much what I need to do and where I need to do it.  I might have a few questions but I know where to go to get the answers.  A small to medium amount of complexity.
-4. Five is something where I have some questions and will need to do some research. A small to medium amount of work will be needed.
-5. Eight is something where I have questions and will need to a significant amount of research. Really don't know how much work is needed at this point.
-6. Thirteen and higher are things where very little is known about the requirement and complexity seems significant.  These stories will likely be broken into smaller stories as more is learned.
+* 1 is something where I know exactly what I need to do and where I need to do it.  No questions and a minimal amount of work.  The smallest amount of complexity.
+* 2 is something where I know exactly what I need to do and where I need to do it.  No questions and a larger amount of work compared to a one.  A small amount of complexity.
+* 3 is something where I know pretty much what I need to do and where I need to do it.  I might have a few questions but I know where to go to get the answers.  A small to medium amount of complexity.
+* 5 is something where I have some questions and will need to do some research. A small to medium amount of work will be needed.
+* 8 is something where I have questions and will need to a significant amount of research. Really don't know how much work is needed at this point.
+* 13 and higher are things where very little is known about the requirement and complexity seems significant.  These stories will likely be broken into smaller stories as more is learned.
 
 High level t shirt sizing
 As you learn more - high level requirements/features can be broken down into more specific, lower complexity tasks
