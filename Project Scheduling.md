@@ -55,4 +55,7 @@ These are some tools that can be used to track the project schedule and do proje
 * [Kaban Board](http://en.wikipedia.org/wiki/Kanban_board)
 * [Gantt Charts](http://en.wikipedia.org/wiki/Gantt_chart)
 
+## Resources
+* [Have We Finished Yet?](http://www.systemsguild.com/havewefinsihed.htm)
+
 
