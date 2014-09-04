@@ -35,31 +35,26 @@ The estimation techniques discussed so far are based on consensus from the team 
 There are likely many others depending on the project and the estimation technique.  Counting components and applying a metric can produce an estimate with more accuracy that something like T-Shirt sizing.
 
 Whatever the technique, estimations are not set in stone.  They are estimates.  Change is inevitable and the longer the team is engaged with the project, the more they will learn, and re-estimation will be necessary in order to verify the accuracy of a projected target release date.  Some initial estimates will go up as complexities are realized, some will go down as the team learns many tasks are not as difficult as they originally projected.  If re-estimation causes the targeted release date to extend, the business has the option to:
-* add time - change the release date
-* add resources - add more people to the project.  This is a sliding scale, not a direct 1 to 1 correlation between velocity and resources.  Twice as many resources will not necessarily double the velocity.  Must consider on-boarding and management of new resources, as well as division of tasks so that additional resources will compliment rather than impede one another.
-* reduce scope - a reduction in scope should not equate to a reduction in quality.  Do not eliminate or reduce testing for example.  Consider moving optional features to a future release.
+* **add time** - change the release date
+* **add resources** - add more people to the project.  This is a sliding scale, not a direct 1 to 1 correlation between velocity and resources.  Twice as many resources will not necessarily double the velocity.  Must consider on-boarding and management of new resources, as well as division of tasks so that additional resources will compliment rather than impede one another.
+* **reduce scope** - a reduction in scope should not equate to a reduction in quality.  Do not eliminate or reduce testing for example.  Consider moving optional features to a future release.
 
-Prioritization
-Scrum Ceremony - Backlog Grooming
-Prioritize higher complexity or higher risk tasks early - you want to fail fast
-Provide features with the highest business value early
- - key is to give the business an opportunity to release early with minimally marketable features. 
- - early feedback
- - work with business to understand 
+## Prioritization
+### Scrum Ceremony - Backlog Grooming
+Once we have some tasks estimated or sized, we can begin rank them in the order to be worked.  Some guidelines for this are:
+* Give higher complexity or higher risk tasks higher priority - you want to fail fast.  Taking on a high complexity task late in the project is very risky because if something doesn't go as planned, it will definitely impact the delivery date and leave the business little time to adjust to the schedule change.
+* Provide features with the highest business value early.  The key is to give the business an opportunity to release early with minimally marketable features. This will also give the project team early feedback.
 
-Understand that...
-	there will always be more to do than fits into the time available
-    dynamics of the world mean that there will be changes that necessitate negotiation and replanning
-    any changes must be communicated to the client as early as possible
+There will always be more to do than fits into the time available to do the work.  The dynamics of the world mean that there will be changes that necessitate negotiation and re-planning.  Any changes in scope or schedule must be communicated to the client as early as possible
 
-Allocating resources
-Scrum Ceremony - Sprint Planning
+## Allocating resources
+### Scrum Ceremony - Sprint Planning
+Another re* gular meeting in the Scrum methodology is the sprint planning meeting where the team decides what work it will commit to in the upcoming implementation cycle or sprint.  This meeting occurs just before the sprint.  Basically, the team will work through a prioritized and sized backlog - a well groomed backlog - and chooses which stories it will take on for that period.  Be aware of dependencies in the stories.  Certain stories may need to be complete before the start of other stories no matter what the current priority is on the backlog.
 
-Tracking the schedule
-Burndown
-Kanban
-Key is visiblity transparency
-Information radiators
-Gantt Charts
+## Tracking the schedule
+These are some tools that can be used to track the project schedule and do project planning.  One of the keys to successful project planning is visibility and transparency.  Any member of the project team or management should be able to understand exactly where the project is in the development cycle at anytime.  This can be done through the use of information radiators like the ones linked below.
+* [Burndown Chart](http://en.wikipedia.org/wiki/Burn_down_chart)
+* [Kaban Board](http://en.wikipedia.org/wiki/Kanban_board)
+* [Gantt Charts](http://en.wikipedia.org/wiki/Gantt_chart)
 
 
