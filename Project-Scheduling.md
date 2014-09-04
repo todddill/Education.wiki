@@ -32,8 +32,6 @@ The estimation techniques discussed so far are based on consensus from the team 
 * Stakeholders
 * Uncertain connections
 	
-There are likely many others depending on the project and the estimation technique.  Counting components and applying a metric can produce an estimate with more accuracy that something like T-Shirt sizing.
-
 Whatever the technique, estimations are not set in stone.  They are estimates.  Change is inevitable and the longer the team is engaged with the project, the more they will learn, and re-estimation will be necessary in order to verify the accuracy of a projected target release date.  Some initial estimates will go up as complexities are realized, some will go down as the team learns many tasks are not as difficult as they originally projected.  If re-estimation causes the targeted release date to extend, the business has the option to:
 * **add time** - change the release date
 * **add resources** - add more people to the project.  This is a sliding scale, not a direct 1 to 1 correlation between velocity and resources.  Twice as many resources will not necessarily double the velocity.  Must consider on-boarding and management of new resources, as well as division of tasks so that additional resources will compliment rather than impede one another.
