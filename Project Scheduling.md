@@ -18,11 +18,9 @@ Rather than estimate time - estimate complexity.  One technique for doing this i
 * 8 is something where I have questions and will need to a significant amount of research. Really don't know how much work is needed at this point.
 * 13 and higher are things where very little is known about the requirement and complexity seems significant.  These stories will likely be broken into smaller stories as more is learned.
 
-Another technique that can be used at a high level (epic or feature) is T-Shirt sizing.  
-As you learn more - high level requirements/features can be broken down into more specific, lower complexity tasks
-You'll establish a velocity for how many task points can be completed in a sprint
-keep breaking down tasks until most have a consistant complexity
-initially there will be many high complexity tasks, but as you learn more, you'll be able to break those into lower complexity tasks
+Another technique that can be used at a high level (epic or feature) is T-Shirt sizing.  This is where you'll size backlog items as small, medium, large, extra large, etc. relative to one another.  If one task seems small, than another that feels bigger may be sized at medium.  This is useful to give management when they are trying gauge projects for the coming quarter perhaps.  They don't want to take on too many extra larges or too few smalls.
+
+As you learn more, gain more experience in the project space, many of the more complex, higher level epics, features and stories will be broken down into more specific, lower complexity tasks.  The team will establish a velocity for how many task points can be completed in a sprint.  Initially, the velocity will be low and will involve fewer, more complicated tasks.  But as time goes on - usually after 3 sprints - the team will get better at estimating, they'll learn more about each other and the project domain.  This will result in a higher, more stable velocity, with the team taking on more points.  Task sizes will stabilize also with few high complexity tasks.
 
 Some estimation techniques involve identifying countable components of the systems, then applying some time or complexity based metric to these in order to provide an educated estimate with increased accuracy.  Some examples of countable components are things like:
 
