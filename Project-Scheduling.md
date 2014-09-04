@@ -18,7 +18,7 @@ Rather than estimate time - estimate complexity.  One technique for doing this i
 * 8 is something where I have questions and will need to a significant amount of research. Really don't know how much work is needed at this point.
 * 13 and higher are things where very little is known about the requirement and complexity seems significant.  These stories will likely be broken into smaller stories as more is learned.
 
-High level t shirt sizing
+Another technique that can be used at a high level (epic or feature) is T-Shirt sizing.  
 As you learn more - high level requirements/features can be broken down into more specific, lower complexity tasks
 You'll establish a velocity for how many task points can be completed in a sprint
 keep breaking down tasks until most have a consistant complexity
