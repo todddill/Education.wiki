@@ -37,7 +37,7 @@ Whatever the technique, estimations are not set in stone.  They are estimates.  
 * **add resources** - add more people to the project.  This is a sliding scale, not a direct 1 to 1 correlation between velocity and resources.  Twice as many resources will not necessarily double the velocity.  Must consider on-boarding and management of new resources, as well as division of tasks so that additional resources will compliment rather than impede one another.
 * **reduce scope** - a reduction in scope should not equate to a reduction in quality.  Do not eliminate or reduce testing for example.  Consider moving optional features to a future release.
 
-Estimates can be qualified with assumptions.  If they are, record those with the story so that if the assumptions prove false, there will be understanding about why the story needed to be re-estimated and assist the team in giving a more accurate estimate on the story.
+Estimates can be qualified with assumptions.  If they are, record those with the story so that if the assumptions prove false, there will be understanding about why the story needed to be re-estimated and assist the team in giving a more accurate estimate on the story.  Be sure to also record any dependencies that will impact the team's ability to deliver on the the story.  Stories with external dependencies should also be prioritized high so that the team can learn about any negative impact from the dependency early in the sprint.
 
 ## Prioritization
 ### Scrum Ceremony - Backlog Grooming
