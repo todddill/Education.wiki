@@ -1,0 +1,13 @@
+[http://en.wikipedia.org/wiki/User_story](http://en.wikipedia.org/wiki/User_story)
+
+In my experience, there can be a fair amount of difficulty in transitioning from formal, written requirement specifications to lightweight, minimally documented conversation starters like user stories.  What tends to happen is that sprint planning, backlog grooming, and other elaboration meetings will drag on for a vast amount of time, much longer than they should, as developers and business representatives haggle and debate and "what if" every last micro detail of the requirement.  No one wants to commit to a time or complexity measure for the story.  Developers tend to overcomplicate, and the business tends to oversimplify, and an extensive amount of debate ensues until a compromise is reached over the complexity/time value assigned to the story.  The value assigned is really just representive of the compromise and not much related to the real complexity of the story.
+
+As organizations mature in agile practices, and teams begin to gel, they tend to more easily recognize good, quantifiable stories in the requirements and the amount of debate over meaning decreases significantly.  They are able to look at a bucket of requirements, identify, and segment a group of tasks from it which are all relatively the same size and with well understood meaning.  Then there will be a smaller amount of work where complexity is not well understood, and the elaboration meetings can be focused on these.
+
+Another difficulty that happens early in the transition is organizations tend to over-document the user story.  Emphasis should be on spoken interaction between the business and the developers - face to face communication.  Two of the reasons we drift back into documenting requirements are:
+
+1.  Disconnected teams - if you can't have face to face conversations, then you have to put it into a format that can be transportable.  This is one of the problems associated with not having co-located teams.
+
+2.  CYA - basically not embracing change.  We want to make sure we have requirements documented so if things change and result in missed deliveries, then we'll have this documented.
+
+Again, as organizations mature in agile practices, they begin to realize the value of having business representative embedded with the delivery team.  This promotes face to face discussion and the team transparency gives the business direct knowledge of the impact of changes on the delivery schedule.
