@@ -2,15 +2,15 @@
 
 Step 1:  First Normal Form (1NF).  Remove repeating groups and identify the primary keys.  Breaking a single structure up into two or more related structures.
 
-    [http://en.wikipedia.org/wiki/First_normal_form](http://en.wikipedia.org/wiki/First_normal_form)
+[http://en.wikipedia.org/wiki/First_normal_form](http://en.wikipedia.org/wiki/First_normal_form)
 
 Step 2:  Second Normal Form (2NF).  Data should be in 1NF, then remove partial dependencies.  This primarily applies to structures with a composite key - a primary key made up of two or more attributes.  A structure not in 2NF will have some non-key attributes dependent only on one attribute in the composite key, and other non-key attributes dependent only on a second attribute in the composite key, but none of these non-key attributes are dependent on both composite key attributes.  These situations can create many-to-many relationships within the structure.  Partially dependent attributes or many-to-many relationships should be broken out into separate related structures.
 
-    [http://en.wikipedia.org/wiki/Second_normal_form](http://en.wikipedia.org/wiki/Second_normal_form)
+[http://en.wikipedia.org/wiki/Second_normal_form](http://en.wikipedia.org/wiki/Second_normal_form)
 
 Step 3:  Third Normal Forms (3NF).  Data should be in 2NF, then remove transitive dependencies.  These are dependencies that are not related at all to the primary key, but are instead related to other non-key attributes.  Transitive dependencies should be removed to separate related structures.
 
-     [http://en.wikipedia.org/wiki/Third_normal_form](http://en.wikipedia.org/wiki/Third_normal_form)
+[http://en.wikipedia.org/wiki/Third_normal_form](http://en.wikipedia.org/wiki/Third_normal_form)
 
 [http://www.dreamincode.net/forums/topic/179103-relational-database-design-normalization/](http://www.dreamincode.net/forums/topic/179103-relational-database-design-normalization/)
 
