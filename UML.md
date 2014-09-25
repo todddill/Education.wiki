@@ -19,6 +19,11 @@ Relationships are the connections between classes.
 ### Whole/Part Relationships
 *  When one class represents the whole object, and other classes represent parts the whole acts as a container for the parts.
 *  Categories - Aggregation, Collection, Composition
+_**Aggregation**_
+* A “has a” relationship.  A car "has a" tire.
+* Provides a means of showing that the whole object is composed of the sum of its parts
+
+
 
 
 
