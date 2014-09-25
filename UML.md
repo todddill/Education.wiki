@@ -39,6 +39,8 @@ _**Composition**_
 * If the whole is deleted, all parts are deleted.
 * Like a birthday cake - if you discard the cake, you discard the icing, the cake, and the decorations.
 
+[UML class diagram notations: Differences between Association, Aggregation and Composition](http://programmers.stackexchange.com/questions/235313/uml-class-diagram-notations-differences-between-association-aggregation-and-co)
+
 
 
 
