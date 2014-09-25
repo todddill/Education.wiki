@@ -11,6 +11,8 @@ Relationships are the connections between classes.
 *  Associations – a structural connection between classes or objects
 *  Whole/part – when one class represents the whole object and other classes represent parts.
 
+![](http://geertbellekens.files.wordpress.com/2010/12/associations.png)
+
 ### Associations
 *  The simplest type of relationship
 *  Association classes are those that are used to break up a many-to-many association between classes.
@@ -23,6 +25,20 @@ Relationships are the connections between classes.
 _**Aggregation**_
 * A “has a” relationship.  A car "has a" tire.
 * Provides a means of showing that the whole object is composed of the sum of its parts
+
+_**Collection**_
+* Consists of a whole and its members
+* Members may change, but the whole retains its identity
+* A weak association
+* Passengers on a bus for example
+
+![](http://metaforclimate.eu/trac/raw-attachment/wiki/tickets/185/uml_collection.gif)
+
+_**Composition**_
+* The whole has a responsibility for the parts, and is a stronger relationship.
+* If the whole is deleted, all parts are deleted.
+* Like a birthday cake - if you discard the cake, you discard the icing, the cake, and the decorations.
+
 
 
 
