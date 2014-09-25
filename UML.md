@@ -4,9 +4,6 @@
 
 ![Use case example](http://agilemodeling.com/images/models/useCaseReuse.gif)
 
-### References
-[What's is the difference between include and extend in use case diagram?](http://stackoverflow.com/questions/1696927/whats-is-the-difference-between-include-and-extend-in-use-case-diagram)
-
 ## Class Diagrams
 Relationships are the connections between classes.
 *  Associations – a structural connection between classes or objects
@@ -40,8 +37,11 @@ _**Composition**_
 * If the whole is deleted, all parts are deleted.
 * Like a birthday cake - if you discard the cake, you discard the icing, the cake, and the decorations.
 
-### References
-[UML class diagram notations: Differences between Association, Aggregation and Composition](http://programmers.stackexchange.com/questions/235313/uml-class-diagram-notations-differences-between-association-aggregation-and-co)
+## References
+* [What's is the difference between include and extend in use case diagram?](http://stackoverflow.com/questions/1696927/whats-is-the-difference-between-include-and-extend-in-use-case-diagram)
+* [UML class diagram notations: Differences between Association, Aggregation and Composition](http://programmers.stackexchange.com/questions/235313/uml-class-diagram-notations-differences-between-association-aggregation-and-co)
+* [UML Videos from Clint Edmondson](http://channel9.msdn.com/Niners/clinted) - this is a great series of videos that explains each the UML diagrams and its relationship to the other diagrams.  It's centered on creating diagrams in Microsoft Visual Studio, but the concepts apply no matter what tool you use to create the diagrams.
+
 
 
 
