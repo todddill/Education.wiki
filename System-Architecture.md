@@ -36,5 +36,4 @@ There are also some disadvantages, generally because of the increased complexity
 > - Leslie Lamport, http://research.microsoft.com/users/lamport/pubs/distributed-system.txt
 
 ### Resources
-
-Distributed Systems Architecture By: Arno Puder; Kay Römer; Frank Pilhofer
+[ Distributed Systems Architecture By: Arno Puder; Kay Römer; Frank Pilhofer](http://www.amazon.com/Distributed-Systems-Architecture-Middleware-Approach/dp/1558606483/ref=sr_1_1?ie=UTF8&qid=1412269587&sr=8-1&keywords=distributed+systems+architecture)
