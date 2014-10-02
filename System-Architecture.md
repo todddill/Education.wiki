@@ -18,7 +18,6 @@ Distributed systems have some advantages over centralized systems like mainframe
 
 4. Improved scalability compared to centralized systems.  Need more throughput to meet the Christmas rush?  Add another box.
 
-
 There are also some disadvantages, generally because of the increased complexity.
 
 1. More components in a system = more stuff that can go wrong
