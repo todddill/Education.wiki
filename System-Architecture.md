@@ -1,4 +1,4 @@
-Distributed Systems
+## Distributed Systems
 
 > "A distributed system is an information-processing system that contains a number of independent computers that cooperate with one another over a communications network in order to achieve a specific objective."
 > - Bapat S. Object-Oriented Networks, Models for Architecture, Operations, and Management. Prentice-Hall International, 1994.
@@ -18,7 +18,7 @@ There are also some disadvantages, generally because of the increased complexity
 1.  More components in a system = more stuff that can go wrong
 2.  Special mechanisms are needed to avert component failures
 3.  Due to the physical and time separation, consistency can be a problem.  Databases and software components get out of synch.
-4.  In wide area distributionss, different types of technology may be incorporated.
+4.  In wide area distributions, different types of technology may be incorporated.
 5.  Special components are needed to integrate the different technologies in a network. 
 6.  Security concerns -parts of a system that cannot be controlled can be vulnerable to hackers and the like. 
 
