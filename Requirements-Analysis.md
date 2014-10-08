@@ -1,7 +1,7 @@
 Software Engineering Radio 188
-	James Robertson
-	Suzanne Robertson
-	Atlantic Systems Guild
+* James Robertson
+* Suzanne Robertson
+* Atlantic Systems Guild
 	
 Agile tends to translate to "get things done more quickly"
 * Really should mean producing business value more quickly
