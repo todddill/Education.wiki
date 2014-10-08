@@ -1,1 +1,2 @@
-[Database As A Queue Anti Pattern](https://github.com/todddill/Education/wiki/Anti-Patterns#database-as-a-queue-anti-pattern)
+* [Database As A Queue Anti Pattern](https://github.com/todddill/Education/wiki/Anti-Patterns#database-as-a-queue-anti-pattern)
+* [Normalization](https://github.com/todddill/Education/wiki/Normalization)
