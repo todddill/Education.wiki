@@ -1,4 +1,4 @@
-Software Engineering Radio 188
+[Software Engineering Radio Episode 188: Requirements in Agile Projects](http://www.se-radio.net/2012/09/episode-188-requirements-in-agile-projects/)
 * James Robertson
 * Suzanne Robertson
 * Atlantic Systems Guild
