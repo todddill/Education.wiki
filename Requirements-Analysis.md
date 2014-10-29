@@ -11,7 +11,7 @@ Shouldn't follow any methodology to rigid
 * Understand the problem well enough as quickly as possible so we can decide what to do that will provide the most value
 * May need certain techniques as models to support this
 
-Systemic Thinking - pattern thinking - transforming complex situations in to simple patterns
+> Systemic Thinking - pattern thinking - transforming complex situations in to simple patterns
 
 Innovation is vital to building useful things
 * building things more quickly without thinking it through leads to building useless things faster
