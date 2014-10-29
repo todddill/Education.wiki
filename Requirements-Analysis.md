@@ -101,7 +101,8 @@ BAs need to be politicians
 * work across silos
 * negotiate
 * need to be able to do effective presentations
-> * take ideas, not be driven by them - systems thinking
+
+> take ideas, not be driven by them - systems thinking
 
 > Most value in systems thinking and innovation comes at iteration -1.
 
