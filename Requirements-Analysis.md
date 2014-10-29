@@ -61,8 +61,8 @@ Requirements must be identified early
 
 We're not trying to build software, we're trying to improve the business
 
-Systemic Thinking requires models be consistent to see effects
-* what happens to the organization when changes are made?
+> Systemic Thinking requires models be consistent to see effects
+> * what happens to the organization when changes are made?
 
 If you just go straight into the code without investigating the problem, you have no idea whether you are solving the right problem.
 
