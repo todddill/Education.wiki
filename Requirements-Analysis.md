@@ -103,7 +103,6 @@ BAs need to be politicians
 * need to be able to do effective presentations
 
 > take ideas, not be driven by them - systems thinking
-
 > Most value in systems thinking and innovation comes at iteration -1.
 
 Software must be valuable to the owner
