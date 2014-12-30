@@ -1,5 +1,6 @@
 ## Model, View, Controller (MVC) Pattern
 **Controller** - focus on setting up the model.  Keep complexity out of the controller.  Insulate it from the outside world to improve testability.
+
 **Model** - Should contain and retrieve the data that it needs.  Should contain methods that respond to events (user) that might require the model to change.
 
 ## Overloading
