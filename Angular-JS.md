@@ -7,4 +7,7 @@
 
 Use a factory to register services with Angular.
 
+### Anonymous functions vs. named functions
+Named functions tend to be easier to read.  Anonymous functions basically define all the parameters, the injection, and the function inline, with the function as the last parameter.  Named functions separate these out and make them easier to read.
+
 
