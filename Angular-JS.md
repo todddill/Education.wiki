@@ -4,6 +4,7 @@
 * facilitate reuse
 * store data - the same instance of a service can be passed to different controllers
 * manage complexity
-Use a factory to register services with Angular
+
+Use a factory to register services with Angular.
 
 
