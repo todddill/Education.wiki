@@ -9,7 +9,7 @@ Relationships are the connections between classes.
 *  Associations – a structural connection between classes or objects
 *  Whole/part – when one class represents the whole object and other classes represent parts.
 
-![](http://geertbellekens.files.wordpress.com/2010/12/associations.png)
+![](https://geertbellekens.files.wordpress.com/2010/12/association-aggregation-composition-notation.png)
 
 ### Associations
 *  The simplest type of relationship
@@ -41,7 +41,7 @@ _**Composition**_
 * [What's is the difference between include and extend in use case diagram?](http://stackoverflow.com/questions/1696927/whats-is-the-difference-between-include-and-extend-in-use-case-diagram)
 * [UML class diagram notations: Differences between Association, Aggregation and Composition](http://programmers.stackexchange.com/questions/235313/uml-class-diagram-notations-differences-between-association-aggregation-and-co)
 * [UML Videos from Clint Edmondson](http://channel9.msdn.com/Niners/clinted) - this is a great series of videos that explains each the UML diagrams and its relationship to the other diagrams.  It's centered on creating diagrams in Microsoft Visual Studio, but the concepts apply no matter what tool you use to create the diagrams.
-
+* [UML Composition vs Aggregation vs Association](http://bellekens.com/2010/12/20/uml-composition-vs-aggregation-vs-association/)
 
 
 
